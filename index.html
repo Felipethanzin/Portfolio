@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#09090d">
+    <meta name="description" content="Felipe Miguel — portfólio de desenvolvimento e tecnologia.">
+    <title>FM / ARC — Felipe Miguel</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="config.js"></script>
+    <script defer src="armor.js"></script>
+    <script defer src="app.js"></script>
+</head>
+
+<body>
+    <a class="skip" href="#sobre">Ir ao conteúdo</a>
+    <div id="progress"></div>
+    <header><a class="brand" href="#inicio"><b>FM<span>.</span></b><small>TECHNOLOGY / ARC</small></a><button id="menu"
+            aria-label="Abrir menu" aria-expanded="false">☰</button>
+        <nav id="nav" aria-label="Navegação"><a href="#inicio" class="active">Início</a><a href="#sobre">Sobre</a><a
+                href="#experiencia">Experiência</a><a href="#skills">Competências</a><a href="#projetos">Projetos</a><a
+                href="#formacao">Formação</a><a href="#contato">Contato</a></nav>
+        <div class="header-actions"><button id="sound" title="Som dos controles" aria-pressed="false">♫</button><button
+                id="motion" title="Alternar animações" aria-pressed="true">◉</button><button id="terminalOpen"
+                title="Abrir terminal">&gt;_</button></div>
+    </header>
+    <main>
+        <section id="inicio" class="hero">
+            <div class="ambient"></div>
+            <div class="hangar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <div class="cinematic-art" aria-hidden="true"></div>
+            <div class="sparks" aria-hidden="true"></div>
+            <div class="hero-copy">
+                <div class="eyebrow"><i></i> PORTFÓLIO PROFISSIONAL / 2026</div>
+                <h1>Felipe<br><em>Miguel<span>.</span></em></h1>
+                <p class="role">Desenvolvedor Front-End Júnior</p>
+                <p class="lead">Desenvolvimento de interfaces, infraestrutura e tecnologia. Transformando conhecimento
+                    em soluções.</p>
+                <div class="actions"><a class="btn primary" href="#projetos">Explorar projetos <span>↗</span></a><button
+                        class="btn" id="resume">Currículo <span>↓</span></button></div>
+                <div class="hero-foot"><span>01 — IDENTIDADE DIGITAL</span><span>RIO DE JANEIRO / BRASIL</span></div>
+            </div>
+            <div class="stage" id="stage">
+                <div class="cinematic-mode"><span class="eyebrow">ARC / CINEMATIC EDITION</span><button id="open3d"
+                        class="btn primary">◈ Explorar armadura 3D · 360°</button><small>VISUALIZAÇÃO INTERATIVA</small>
+                </div>
+                <div class="halo">
+                    <div></div>
+                </div>
+                <div class="stage-grid"></div><canvas id="armor" tabindex="0"
+                    aria-label="Armadura tridimensional. Arraste ou use as setas para girar. Use mais e menos para zoom."></canvas>
+                <div class="stage-top"><span><i></i> LIVE / 3D VIEWER</span><span>ARC–01</span></div>
+                <div class="callout c1"><b>01</b> ÓPTICA<br><small>EMISSIVE ARRAY</small></div>
+                <div class="callout c2"><b>02</b> ARC CORE<br><small>ENERGY ONLINE</small></div>
+                <div class="floor"></div>
+                <div class="viewer-controls"><button id="rotate" aria-pressed="true"
+                        title="Rotação automática">⟳</button><button id="minus" title="Afastar">−</button><button
+                        id="plus" title="Aproximar">+</button><button id="explode" aria-pressed="false"
+                        title="Vista explodida">⛶</button><button id="reset" title="Restaurar posição">↺</button><button
+                        id="full" title="Ampliar visualizador">↗</button></div>
+                <p class="viewer-hint" id="viewerHint">ARRASTE PARA GIRAR · ROLE PARA ZOOM</p>
+            </div>
+            <aside class="status">
+                <div class="eyebrow">/ SYSTEM OVERVIEW</div>
+                <div class="holo-scan" aria-hidden="true"><span>ARC / OPTICAL SCAN</span><svg viewBox="0 0 160 100"
+                        fill="none" stroke="currentColor">
+                        <path
+                            d="M57 20 85 9 112 21 127 43 116 69 92 88 67 77 46 52Z M57 20 71 40 46 52 M85 9 84 33 112 21 M71 40 84 33 109 42 127 43 M67 77 71 40 92 88 109 42 116 69 M46 52 109 42 M57 20 112 21 M71 40 116 69" />
+                        <ellipse cx="86" cy="49" rx="65" ry="40" stroke-dasharray="3 5" />
+                    </svg></div>
+                <div class="panel">
+                    <div class="panel-title"><span>STATUS DO SISTEMA</span><i></i></div>
+                    <div class="statusline">Desenvolvimento <small>ONLINE</small></div>
+                    <div class="statusline">Infraestrutura <small>ONLINE</small></div>
+                    <div class="statusline">Projetos <small>ONLINE</small></div>
+                    <div class="panel-bottom"><span>ARC INTERFACE</span><b>V.02</b></div>
+                </div>
+                <div class="panel telemetry">
+                    <div class="panel-title">VISUALIZAÇÃO 3D</div>
+                    <div class="readout"><strong id="angle">000°</strong><span>AZIMUTE</span></div>
+                    <div class="meter"><b id="angleBar"></b></div><small id="renderStatus">Inicializando
+                        visualizador</small>
+                </div><a href="#sobre" class="scroll-link">↓ <span>CONTINUAR EXPLORANDO</span></a>
+            </aside>
+        </section>
+        <section class="strip">
+            <div><span>01 /</span><strong>3</strong> Experiências</div>
+            <div><span>02 /</span><strong>2</strong> Formações</div>
+            <div><span>03 /</span><strong>5</strong> Certificações</div>
+            <div><span>04 /</span><strong>2026</strong> Portfólio</div>
+        </section>
+        <section id="sobre" class="section reveal">
+            <div class="eyebrow">01 / PERFIL DO OPERADOR</div>
+            <div class="section-head">
+                <h2>Tecnologia com<br><em>propósito.</em></h2>
+                <p>Uma interface para conhecer quem está por trás do código.</p>
+            </div>
+            <div class="about-grid">
+                <div class="core-card panel">
+                    <div class="core">
+                        <div></div>
+                    </div><span>ARC CORE / FM</span><small>IDENTIDADE DIGITAL</small>
+                </div>
+                <div class="panel about">
+                    <h3>Sobre mim</h3>
+                    <p>Técnico em Desenvolvimento de Sistemas e estudante de Análise e Desenvolvimento de Sistemas
+                        (ADS). Atuo com desenvolvimento de interfaces web, aplicações responsivas, HTML, CSS, JavaScript
+                        e Git, além de suporte técnico e infraestrutura.</p>
+                    <div class="chips"><span>Interfaces</span><span>Infraestrutura</span><span>Resolução de
+                            problemas</span></div><a class="textlink" href="#contato">Iniciar comunicação ↗</a>
+                </div>
+            </div>
+        </section>
+        <section id="experiencia" class="section reveal">
+            <div class="eyebrow">02 / TRAJETÓRIA</div>
+            <div class="section-head">
+                <h2>Experiência<br><em>profissional.</em></h2>
+                <p>Da robótica à infraestrutura e ao suporte em tecnologia.</p>
+            </div>
+            <div class="timeline">
+                <article class="panel"><span class="date">06/2026 — ATUAL</span>
+                    <h3>Estagiário de TI</h3><b>Marinha do Brasil</b>
+                    <p>Suporte técnico, manutenção de computadores, sistemas de abastecimento e infraestrutura de TI e
+                        redes.</p>
+                </article>
+                <article class="panel"><span class="date">04/2026 — 06/2026</span>
+                    <h3>Assistente de laboratório de informática</h3><b>Varejão Informática</b>
+                    <p>Montagem e manutenção de computadores, configuração de hardware e software, organização de
+                        equipamentos.</p>
+                </article>
+                <article class="panel"><span class="date">01/2024 — 12/2024</span>
+                    <h3>Integrante da equipe de robótica</h3><b>Spartan Team</b>
+                    <p>Competições, programação, automação, construção e testes de robôs.</p>
+                </article>
+            </div>
+        </section>
+        <section id="skills" class="section reveal">
+            <div class="eyebrow">03 / ARSENAL TECNOLÓGICO</div>
+            <div class="section-head">
+                <h2>Competências<span>.</span></h2>
+                <p>Explore as tecnologias e áreas de atuação.</p>
+            </div>
+            <div class="filters" id="skillFilters"></div>
+            <div class="skills" id="skillGrid"></div>
+        </section>
+        <section id="projetos" class="section reveal">
+            <div class="eyebrow">04 / LABORATÓRIO DIGITAL</div>
+            <div class="section-head">
+                <h2>Projetos em<br><em>destaque.</em></h2>
+                <p>Conheça as experiências e conceitos de desenvolvimento.</p>
+            </div>
+            <div class="filters" id="projectFilters"></div>
+            <div class="projects" id="projectGrid"></div>
+        </section>
+        <section id="formacao" class="section reveal">
+            <div class="eyebrow">05 / CONHECIMENTO</div>
+            <div class="section-head">
+                <h2>Formação<span>.</span></h2>
+                <p>Formação técnica, graduação e certificações.</p>
+            </div>
+            <div class="timeline" id="education"></div>
+        </section>
+        <section id="contato" class="section reveal connection">
+            <div class="eyebrow">07 / CONEXÃO</div>
+            <h2>Vamos <em>conversar?</em></h2>
+            <div class="connection-line"></div>
+            <p>Estou aberto a novas oportunidades, projetos e conexões profissionais.</p>
+            <div id="contactLinks" class="social-grid"></div><button id="copyEmail" class="btn copy-email">Copiar
+                e-mail</button>
+        </section>
+    </main>
+    <footer><a class="brand" href="#inicio"><b>FM<span>.</span></b><small>TECHNOLOGY / ARC</small></a><span>© 2026
+            Felipe Miguel · Projeto independente</span><a href="#inicio">VOLTAR AO TOPO ↑</a></footer>
+    <button class="assistant-toggle" id="assistantOpen" aria-label="Abrir assistente ARC">✳ <span>ARC
+            ASSIST</span></button>
+    <aside class="assistant panel" id="assistant" hidden>
+        <div class="panel-title">ARC / ASSISTENTE LOCAL <button id="assistantClose" aria-label="Fechar">×</button></div>
+        <div id="chatLog" role="log">
+            <p>ARC online. Posso indicar projetos, experiência, competências e contato.</p>
+        </div>
+        <div class="quick" id="quick"></div>
+        <form id="chatForm"><input id="chatInput" placeholder="Digite sua pergunta" aria-label="Pergunta"
+                required><button class="btn primary" type="submit">↗</button></form>
+    </aside>
+    <dialog id="detail">
+        <div class="modal-top"><span>ARC / INFORMAÇÕES</span><button data-close="detail" aria-label="Fechar">×</button>
+        </div>
+        <div id="detailContent"></div>
+    </dialog>
+    <dialog id="terminal">
+        <div class="modal-top"><span>ARC / TERMINAL</span><button data-close="terminal" aria-label="Fechar">×</button>
+        </div>
+        <pre id="terminalLog" role="log">ARC shell v1.0\nDigite help para ver os comandos.</pre>
+        <form id="terminalForm"><span>❯</span><input id="terminalInput" autocomplete="off" aria-label="Comando"
+                placeholder="help"><button class="btn" type="submit">Executar</button></form>
+    </dialog>
+    <div id="toast" role="status"></div><noscript>Ative o JavaScript para usar o visualizador 3D e as funções
+        interativas.</noscript>
+</body>
+
+</html>
